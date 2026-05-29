@@ -1,0 +1,55 @@
+# ============================================
+# Streamlit 性能优化配置
+# ============================================
+
+[server]
+# 启用WebSocket压缩，减少网络传输
+enableWebsocketCompression = true
+
+# 最大上传大小 (MB)
+maxUploadSize = 50
+
+# 启用CORS（如果需要）
+enableCORS = false
+
+# 启用XSRF保护
+enableXsrfProtection = true
+
+[runner]
+# 快速重跑模式 - 减少不必要的脚本重新执行
+fastReruns = true
+
+# 魔法命令启用（调试用）
+magicEnabled = true
+
+# 安装Tracer（调试用）
+installTracer = false
+
+# 固定随机种子（如果需要可复现性）
+# fixRandomSeed = false
+
+[client]
+# 显示错误详情
+showErrorDetails = true
+
+# 工具栏模式
+toolbarMode = "auto"
+
+[browser]
+# 自动收集使用统计（可选关闭）
+gatherUsageStats = false
+
+[theme]
+# 主题设置（可选）
+# primaryColor = "#FF4B4B"
+# backgroundColor = "#FFFFFF"
+# secondaryBackgroundColor = "#F0F2F6"
+# textColor = "#262730"
+# font = "sans serif"
+
+# ============================================
+# 优化说明：
+# 1. fastReruns=true - 减少表单内控件的重跑
+# 2. enableWebsocketCompression=true - 加速数据传输
+# 3. 这些配置会在应用启动时自动加载
+# ============================================

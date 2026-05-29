@@ -1,0 +1,5 @@
+streamlit==1.52.2
+pandas==2.3.3
+pymysql==1.2.0
+streamlit-aggrid==1.2.1.post2
+python-dateutil>=2.8.0

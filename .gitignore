@@ -1,0 +1,25 @@
+# Streamlit secrets (包含敏感信息，不要上传)
+.streamlit/secrets.toml
+
+# 本地文档和测试文件
+local_docs/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 数据库文件
+*.db
+*.sqlite
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
